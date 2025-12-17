@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "nivel": "INFO",
+    "mensagem": "Início do processamento"
+  },
+  {
+    "id": 2,
+    "nivel": "WARN",
+    "mensagem": "Tentativa 2"
+  },
+  {
+    "id": 3,
+    "nivel": "ERROR",
+    "mensagem": "Timeout externo"
+  }
+]
